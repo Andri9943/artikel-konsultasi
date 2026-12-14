@@ -4,94 +4,102 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Konsultasi Artikel Akademik</title>
+    <meta name="description" content="Konsultasi penulisan artikel untuk jurnal nasional terakreditasi dan jurnal terindeks Scopus, termasuk review dan editing naskah.">
+    <meta name="color-scheme" content="light dark">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Konsultasi Artikel Akademik</h1>
-            <nav>
+    <a class="lewati" href="#utama">Lewati ke isi</a>
+
+    <header class="kepala">
+        <div class="container kepala-isi">
+            <a class="merek" href="#hero">Konsultasi Artikel Akademik</a>
+            <nav aria-label="Menu utama">
                 <ul>
                     <li><a href="#layanan">Layanan</a></li>
-                    <li><a href="#artikel">Artikel Referensi</a></li>
+                    <li><a href="#artikel">Artikel</a></li>
                     <li><a href="#kontak">Kontak</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <section id="hero">
-        <div class="container">
-            <h2>Konsultasi Pembuatan Artikel Berindeks Nasional & Scopus</h2>
-            <p>Dapatkan bantuan profesional untuk publikasi artikel akademik berkualitas tinggi</p>
-            <a href="#kontak" class="btn">Konsultasi Sekarang</a>
-        </div>
-    </section>
+    <main id="utama">
+        <section id="hero">
+            <div class="container">
+                <h1>Konsultasi Pembuatan Artikel Berindeks Nasional &amp; Scopus</h1>
+                <p>Pendampingan menyusun, menelaah, dan merapikan naskah artikel akademik Anda sampai siap dikirim ke jurnal.</p>
+                <a href="#kontak" class="btn">Konsultasi Sekarang</a>
+            </div>
+        </section>
 
-    <section id="layanan">
-        <div class="container">
-            <h2>Layanan Kami</h2>
-            <div class="services">
-                <div class="service">
-                    <h3>Konsultasi Artikel Scopus</h3>
-                    <p>Bantuan penulisan artikel untuk jurnal terindeks Scopus</p>
-                </div>
-                <div class="service">
-                    <h3>Konsultasi Artikel Nasional</h3>
-                    <p>Bantuan penulisan artikel untuk jurnal nasional terakreditasi</p>
-                </div>
-                <div class="service">
-                    <h3>Review dan Editing</h3>
-                    <p>Peninjauan dan perbaikan artikel yang sudah ada</p>
+        <section id="layanan">
+            <div class="container">
+                <h2>Layanan Kami</h2>
+                <div class="grid">
+                    <div class="kartu">
+                        <h3>Konsultasi Artikel Scopus</h3>
+                        <p>Pendampingan penulisan artikel untuk jurnal terindeks Scopus.</p>
+                    </div>
+                    <div class="kartu">
+                        <h3>Konsultasi Artikel Nasional</h3>
+                        <p>Pendampingan penulisan artikel untuk jurnal nasional terakreditasi.</p>
+                    </div>
+                    <div class="kartu">
+                        <h3>Review dan Editing</h3>
+                        <p>Penelaahan dan perbaikan naskah yang sudah Anda tulis.</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="artikel">
-        <div class="container">
-            <h2>Artikel Referensi</h2>
-            <div class="articles">
-                <div class="article">
-                    <h3>Tips Menulis Artikel Scopus</h3>
-                    <p>Panduan lengkap untuk meningkatkan peluang publikasi di jurnal Scopus</p>
-                    <a href="#">Baca Selengkapnya</a>
-                </div>
-                <div class="article">
-                    <h3>Struktur Artikel Ilmiah</h3>
-                    <p>Panduan menyusun bagian-bagian artikel sesuai standar internasional</p>
-                    <a href="#">Baca Selengkapnya</a>
+        <section id="artikel" class="selang">
+            <div class="container">
+                <h2>Artikel Referensi</h2>
+                <div class="grid">
+                    <div class="kartu">
+                        <h3>Tips Menulis Artikel Scopus</h3>
+                        <p>Panduan meningkatkan peluang naskah diterima di jurnal terindeks Scopus.</p>
+                        <span class="label">Segera terbit</span>
+                    </div>
+                    <div class="kartu">
+                        <h3>Struktur Artikel Ilmiah</h3>
+                        <p>Panduan menyusun bagian-bagian artikel sesuai standar internasional.</p>
+                        <span class="label">Segera terbit</span>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="kontak">
-        <div class="container">
-            <h2>Hubungi Kami</h2>
-            <form>
-                <div class="form-group">
-                    <label for="nama">Nama</label>
-                    <input type="text" id="nama" name="nama" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="pesan">Pesan</label>
-                    <textarea id="pesan" name="pesan" required></textarea>
-                </div>
-                <button type="submit" class="btn">Kirim Pesan</button>
-            </form>
-        </div>
-    </section>
+        <section id="kontak">
+            <div class="container sempit">
+                <h2>Hubungi Kami</h2>
+
+                <!-- Tampil selama kontak belum diisi di js/main.js -->
+                <p class="catatan" data-tanpa-kontak>Kontak resmi segera tersedia. Silakan kembali lagi nanti.</p>
+
+                <!-- Tampil setelah kontak diisi: pesan dikirim lewat WhatsApp/email Anda sendiri, tidak disimpan di situs -->
+                <form id="form-kontak" data-ada-kontak hidden>
+                    <div class="form-group">
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" name="nama" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan" required placeholder="Contoh: Saya ingin konsultasi artikel untuk jurnal nasional, topik manajemen."></textarea>
+                    </div>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                    <p class="kecil">Tombol ini membuka WhatsApp atau aplikasi email Anda. Pesan tidak disimpan di situs ini.</p>
+                </form>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 Konsultasi Artikel Akademik. All rights reserved.</p>
+            <p>&copy; <span id="tahun">2026</span> Konsultasi Artikel Akademik</p>
         </div>
     </footer>
-<script src="js/main.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

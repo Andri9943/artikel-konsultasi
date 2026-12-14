@@ -1,0 +1,12 @@
+{
+  "name": "artikel-konsultasi",
+  "version": "1.0.0",
+  "description": "Halaman layanan konsultasi pembuatan artikel akademik",
+  "private": true,
+  "scripts": {
+    "build": "rm -rf build && mkdir -p build && cp -R index.html css js build/",
+    "serve": "npx --yes serve -l 8080 ."
+  },
+  "keywords": ["konsultasi", "artikel", "akademik"],
+  "license": "ISC"
+}
